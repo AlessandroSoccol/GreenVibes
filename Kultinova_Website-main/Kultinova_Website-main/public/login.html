@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <!--=============== Favicon ===============-->
+    <link rel="shortcut icon" href="/public/assets/img/favicon.ico" type="image/x-icon">
+    <!--=============== Swiper CSS ===============-->
+    <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
+    <!--=============== Remixicons ===============-->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!--=============== Custom StyleSheet ===============-->
+    <link rel="stylesheet" href="/public/assets/scss/styles.css">
+</head>
+<body>
+     <!--=============== Header ===============-->
+     <header class="header" id="header">
+        <nav class="nav">
+            <div class="navbar" id="navbar">
+                <a href="#">
+                    <img src="/public/assets/img/logo.png" class="nav__brand" alt="GreenVibes">
+                </a>    
+
+                <ul class="navbar__list">
+                    <li class="navbar__item">
+                        <a href="index.html" class="navbar__link active-link">Inicio</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="about.html" class="navbar__link">Acerca De</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="productos.html" class="navbar__link">Productos</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="#" class="navbar__link">FAQs</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="#" class="navbar__link">Contactanos</a>
+                    </li>
+                </ul>
+                
+                <div class="navbar__shopping">
+                    <a href="#" class="navbar__heart" id="heart">
+                        <i class="ri-heart-3-line"></i>
+                    </a>
+                    <a href="#" class="navbar__cart" id="cart-shop">
+                        <i class="ri-shopping-bag-line"></i>
+                        <span>0</span>
+                    </a>
+                    <a href="login.html" class="navbar__btn signin">
+                        Iniciar sesión
+                    </a>
+                </div>
+                
+                <div class="navbar__close" id="navbar-close">
+                    <i class="ri-close-line"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!--Login-->
+    <section class="steps section container" id="steps">
+        <div class="steps__bg">
+            <h2 class="steps__title">
+                Registrese <br> aquí
+            </h2>
+
+            <div class="steps__container">
+                <form class="steps__card" name="form" action="registro.php" method="post">
+                    <h3 class="steps__card-title">nombreusuario</h3>
+                    <label for="username"></label>
+                    <input type="text" name="nombre" placeholder="Ingrese su nombre de usuario">
+                </form>
+
+                <form class="steps__card" name="form" action="registro.php" method="post">
+                    <h3 class="steps__card-title">Password</h3>
+                    <label for="password"></label>
+                    <input  type="password" name="contraseña" placeholder="Ingrese su contraseña">
+                </form>
+
+                <form class="steps__card" name="form" action="registro.php" method="post">
+                    <h3 class="steps__card-title">Ingresa</h3>
+                    <input type="submit" value="Log in">
+                    <p class="steps__card-description">Haga click en el boton ingresar para finalizar el inicio de seción.</p>
+                </form>
+            </div>
+            <br>
+            <center><a class="des" href="#"> Perdiste tu contraseña?</a></center> <br>
+            <center><a class="des" href="#">No tienes una cuenta?</a></center>
+        </div>
+    </section>
+        <!--=============== JQuery ===============-->
+        <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+        <!--=============== Swiper JS ===============-->
+        <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+        <!--=============== SCROLL REVEAL ===============-->
+        <script src="/public/assets/js/scrollreveal.min.js"></script>
+        <!--=============== Custom JS ===============-->
+        <script src="/public/assets/js/testimonials.js"></script>
+        <script src="/public/assets/js/products.js"></script>
+        <script src="/public/assets/js/main.js"></script>
+</body>
+</html>
